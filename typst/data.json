@@ -1,0 +1,14 @@
+{
+  "title": "",
+  "table": {
+    "width": 254,
+    "height": 127,
+    "cushion": 8
+  },
+  "balls": [
+    { "id": "white",  "x": 63.5,  "y": 63.5, "color": "#ffffff", "label": "", "radius": 4.0, "stroke": "#000000" },
+    { "id": "yellow", "x": 127.0, "y": 63.5, "color": "#e0a800", "label": "", "radius": 4.0, "stroke": "#000000" },
+    { "id": "red",    "x": 190.5, "y": 63.5, "color": "#d83a3a", "label": "", "radius": 4.0, "stroke": "#000000" }
+  ],
+  "arrows": []
+}
